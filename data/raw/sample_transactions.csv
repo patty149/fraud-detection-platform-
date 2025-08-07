@@ -1,4 +1,4 @@
-transaction_id,user_id,merchant_id,amount,currency,timestamp,ip_address,device_type,payment_method,is_fraud
+cdtransaction_id,user_id,merchant_id,amount,currency,timestamp,ip_address,device_type,payment_method,is_fraud
 txn_000000,861,322,15.77,USD,2025-07-31 07:13:17.407180,187.176.89.201,mobile,credit_card,0
 txn_000001,3773,346,2.39,USD,2025-08-02 22:42:17.407190,212.178.138.248,desktop,paypal,0
 txn_000002,3093,245,28.31,USD,2025-08-02 04:07:17.407192,52.213.196.158,mobile,debit_card,0
